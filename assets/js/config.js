@@ -88,18 +88,28 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "QphyjeVUglk",
+  featuredVideoId: "e7rWlADTKMY",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "e7rWlADTKMY",
+      "title": "ഹിറ്റ്മാൻ ബാക്ക്... മുംബൈ വരാർ !  | Rohit Sharma | IPL 2027 | Mumbai Indians",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "4 hours ago",
+      "views": "8.0K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'ഹിറ്റ്മാൻ ബാക്ക്... മുംബൈ വരാർ !  | Rohit Sharma | IPL 2027 | Mumbai Indians'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "QphyjeVUglk",
       "title": "സഞ്ജുവിനേ കഴിയൂ ! SMT യിൽ കേരളത്തിന്‍റെ പ്രതീക്ഷകള്‍ | Sanju Samson | Azharuddin",
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "4 hours ago",
-      "views": "15K views",
+      "published": "9 hours ago",
+      "views": "44K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സഞ്ജുവിനേ കഴിയൂ ! SMT യിൽ കേരളത്തിന്‍റെ പ്രതീക്ഷകള്‍ | Sanju Samson | Azharuddin'. Watch the full breakdown on Final Third."
     },
     {
@@ -109,7 +119,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "63K views",
+      "views": "68K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സ്റ്റോക്സിനെ മുംബൈക്ക് വേണോ ? ഹോപ്പിൽ കണ്ണു വച്ച് വമ്പന്മാർ ? | IPL Mini Auction | Ben Stocks'. Watch the full breakdown on Final Third."
     },
     {
@@ -119,7 +129,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
       "published": "2 days ago",
-      "views": "63K views",
+      "views": "65K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'മോറീന്യോ റയലിനെ ഒരു ടീമാക്കി മാറ്റി കഴിഞ്ഞിരിക്കുന്നു ! Real Madrid | Jude bellingham| Jose mourinho'. Watch the full breakdown on Final Third."
     },
     {
@@ -189,7 +199,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "1 week ago",
-      "views": "152K views",
+      "views": "153K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ലേലത്തിൽ ഇനി വൻ നീക്കങ്ങൾ കാണാം ! | IPL 2027 auction| IPL released players | IPL retention list 2027'. Watch the full breakdown on Final Third."
     },
     {
