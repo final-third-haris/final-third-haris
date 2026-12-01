@@ -98,8 +98,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "5 hours ago",
-      "views": "15K views",
+      "published": "14 hours ago",
+      "views": "24K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഇനി ബാർസ വിട്ട് കൊടുക്കില്ല ,റയൽ കുറെ വിയർക്കും ! Barcelona | Real Madrid'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +108,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "european-football",
       "playlistTitle": "European & World Football",
-      "published": "8 hours ago",
-      "views": "11K views",
+      "published": "16 hours ago",
+      "views": "14K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ആ ഹാന്‍റ് ബോള്‍ അത്ര നിഷ്കളങ്കമല്ല !  arsenal vs man city | var controversy'. Watch the full breakdown on Final Third."
     },
     {
@@ -119,7 +119,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "45K views",
+      "views": "46K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഗംഭീറിൻ്റെ നാറിയ കളികൾ! Mohammed Siraj | Gautam Gambhir'. Watch the full breakdown on Final Third."
     },
     {
@@ -139,7 +139,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "2 days ago",
-      "views": "76K views",
+      "views": "77K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സഞ്ജുവിനേ കഴിയൂ ! SMT യിൽ കേരളത്തിന്‍റെ പ്രതീക്ഷകള്‍ | Sanju Samson | Azharuddin'. Watch the full breakdown on Final Third."
     },
     {
@@ -149,7 +149,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "3 days ago",
-      "views": "83K views",
+      "views": "84K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സ്റ്റോക്സിനെ മുംബൈക്ക് വേണോ ? ഹോപ്പിൽ കണ്ണു വച്ച് വമ്പന്മാർ ? | IPL Mini Auction | Ben Stocks'. Watch the full breakdown on Final Third."
     },
     {
@@ -2552,7 +2552,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
       "published": "Yesterday",
-      "views": "14K views",
+      "views": "17K views",
       "summary": "വാട്ടർ ബോയ് ആയി തുടരുക !"
     },
     {
