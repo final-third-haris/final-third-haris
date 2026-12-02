@@ -88,18 +88,28 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "h8HwrvPWfc4",
+  featuredVideoId: "oD5-eEGd-sE",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "oD5-eEGd-sE",
+      "title": "സിറാജിനെ ഒഴിവാക്കിയ തീരുമാനം തന്നെയായിരുന്നു ശരിയെന്ന് ഗംഭീര്‍ ! Gautam Gambhir",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "16 hours ago",
+      "views": "40K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'സിറാജിനെ ഒഴിവാക്കിയ തീരുമാനം തന്നെയായിരുന്നു ശരിയെന്ന് ഗംഭീര്‍ ! Gautam Gambhir'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "h8HwrvPWfc4",
       "title": "ഇനി ബാർസ വിട്ട് കൊടുക്കില്ല ,റയൽ കുറെ വിയർക്കും ! Barcelona | Real Madrid",
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "14 hours ago",
-      "views": "24K views",
+      "published": "Yesterday",
+      "views": "39K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഇനി ബാർസ വിട്ട് കൊടുക്കില്ല ,റയൽ കുറെ വിയർക്കും ! Barcelona | Real Madrid'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "european-football",
       "playlistTitle": "European & World Football",
-      "published": "16 hours ago",
-      "views": "14K views",
+      "published": "Yesterday",
+      "views": "24K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ആ ഹാന്‍റ് ബോള്‍ അത്ര നിഷ്കളങ്കമല്ല !  arsenal vs man city | var controversy'. Watch the full breakdown on Final Third."
     },
     {
@@ -118,8 +128,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "Yesterday",
-      "views": "46K views",
+      "published": "2 days ago",
+      "views": "49K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഗംഭീറിൻ്റെ നാറിയ കളികൾ! Mohammed Siraj | Gautam Gambhir'. Watch the full breakdown on Final Third."
     },
     {
@@ -128,8 +138,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 days ago",
-      "views": "29K views",
+      "published": "3 days ago",
+      "views": "31K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഹിറ്റ്മാൻ ബാക്ക്... മുംബൈ വരാർ !  | Rohit Sharma | IPL 2027 | Mumbai Indians'. Watch the full breakdown on Final Third."
     },
     {
@@ -138,8 +148,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 days ago",
-      "views": "77K views",
+      "published": "3 days ago",
+      "views": "79K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സഞ്ജുവിനേ കഴിയൂ ! SMT യിൽ കേരളത്തിന്‍റെ പ്രതീക്ഷകള്‍ | Sanju Samson | Azharuddin'. Watch the full breakdown on Final Third."
     },
     {
@@ -148,8 +158,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "3 days ago",
-      "views": "84K views",
+      "published": "4 days ago",
+      "views": "88K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സ്റ്റോക്സിനെ മുംബൈക്ക് വേണോ ? ഹോപ്പിൽ കണ്ണു വച്ച് വമ്പന്മാർ ? | IPL Mini Auction | Ben Stocks'. Watch the full breakdown on Final Third."
     },
     {
@@ -158,7 +168,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
-      "published": "4 days ago",
+      "published": "5 days ago",
       "views": "67K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'മോറീന്യോ റയലിനെ ഒരു ടീമാക്കി മാറ്റി കഴിഞ്ഞിരിക്കുന്നു ! Real Madrid | Jude bellingham| Jose mourinho'. Watch the full breakdown on Final Third."
     },
@@ -168,7 +178,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "5 days ago",
+      "published": "6 days ago",
       "views": "82K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'എതിരാളികളോട് സഹതാപം മാത്രം! | Vaibhav Sooryavanshi | INDIA Vs UAE'. Watch the full breakdown on Final Third."
     },
@@ -2551,8 +2561,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
-      "published": "Yesterday",
-      "views": "17K views",
+      "published": "2 days ago",
+      "views": "22K views",
       "summary": "വാട്ടർ ബോയ് ആയി തുടരുക !"
     },
     {
