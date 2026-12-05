@@ -98,8 +98,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "Just now",
-      "views": "769 views",
+      "published": "6 hours ago",
+      "views": "15K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'വൈഭവിനെ ഇനി വെട്ടില്ല; സഞ്ജു ആ സ്ഥാനം മറന്നേക്കൂ ? | Sanju Samson'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +108,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "6 hours ago",
-      "views": "20K views",
+      "published": "11 hours ago",
+      "views": "40K views",
       "summary": "Analysis and match debrief by Haris Nenmara on ''കോഹ്ലിയുടെ കരിയര്‍ നശിപ്പിച്ചത് താനാണ്'; ഗംഭീറിനെതിരെ രൂക്ഷ വിമര്‍ശനം| Gautam Gambhir'. Watch the full breakdown on Final Third."
     },
     {
@@ -119,7 +119,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "25K views",
+      "views": "27K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'IPL ലേലത്തിന് 9 മലയാളി താരങ്ങൾ ; ഡിമാൻ്റ് ആർക്കൊക്കെ | IPL Mini Auction'. Watch the full breakdown on Final Third."
     },
     {
@@ -129,7 +129,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
       "published": "Yesterday",
-      "views": "35K views",
+      "views": "39K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'എൻട്രിക്ക് റയൽ വിടും ! കണ്ണു വച്ച് എസി മിലാൻ | January Transfer Window'. Watch the full breakdown on Final Third."
     },
     {
@@ -149,7 +149,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
       "published": "3 days ago",
-      "views": "53K views",
+      "views": "54K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'അന്ന് ബാർസ വിടില്ലായിരുന്നു ! Neymar | Mbappe | Barcelona | PSG'. Watch the full breakdown on Final Third."
     },
     {
@@ -208,7 +208,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "6 days ago",
+      "published": "1 week ago",
       "views": "33K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഹിറ്റ്മാൻ ബാക്ക്... മുംബൈ വരാർ !  | Rohit Sharma | IPL 2027 | Mumbai Indians'. Watch the full breakdown on Final Third."
     },
