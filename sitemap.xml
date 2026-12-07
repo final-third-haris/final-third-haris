@@ -8,43 +8,43 @@
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/football/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/cricket/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/about.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/editorial.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/contact.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/privacy.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/terms.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1079,6 +1079,34 @@
       <video:description>Analysis and match debrief by Haris Nenmara on 'യമാൽ ഇല്ലെങ്കിൽ എന്താ, അഡയേമി ഉണ്ടല്ലോ ! Barcelona | Raphinha | Karim Adayemi'. Watch the full breakdown on Final Third.</video:description>
       <video:player_loc>https://www.youtube.com/embed/ixyXIijk3Og</video:player_loc>
       <video:publication_date>2026-12-06T12:15:28+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.finalthird-haris.com/cricket/sanju-samson-csk-ipl-pjtoct/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PJTOcTwgeD0/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>ഒറ്റ സീസൺ മതി.. എല്ലാം മാറി മറിയാൻ ! Sanju samson | Csk | IPL</video:title>
+      <video:description>Analysis and match debrief by Haris Nenmara on 'ഒറ്റ സീസൺ മതി.. എല്ലാം മാറി മറിയാൻ ! Sanju samson | Csk | IPL'. Watch the full breakdown on Final Third.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/PJTOcTwgeD0</video:player_loc>
+      <video:publication_date>2026-12-07T14:04:51+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.finalthird-haris.com/football/kerala-blasters-neboj-a-kosovi-gm8fw6/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gm8fW6mnc3M/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>സനാന്‍റെ വേഗപ്പാച്ചിലുകള്‍, നിരാശ ബാക്കിയാക്കുന്ന ഗ്രീന്‍ | kerala blasters | Nebojša Kosović</video:title>
+      <video:description>Analysis and match debrief by Haris Nenmara on 'സനാന്‍റെ വേഗപ്പാച്ചിലുകള്‍, നിരാശ ബാക്കിയാക്കുന്ന ഗ്രീന്‍ | kerala blasters | Nebojša Kosović'. Watch the full breakdown on Final Third.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/gm8fW6mnc3M</video:player_loc>
+      <video:publication_date>2026-12-07T10:20:18+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
