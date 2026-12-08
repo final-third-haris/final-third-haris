@@ -98,8 +98,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "5 hours ago",
-      "views": "15K views",
+      "published": "12 hours ago",
+      "views": "19K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഒറ്റ സീസൺ മതി.. എല്ലാം മാറി മറിയാൻ ! Sanju samson | Csk | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +108,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "kbfc-isl",
       "playlistTitle": "Kerala Blasters & Indian Football",
-      "published": "9 hours ago",
-      "views": "42K views",
+      "published": "16 hours ago",
+      "views": "49K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സനാന്‍റെ വേഗപ്പാച്ചിലുകള്‍, നിരാശ ബാക്കിയാക്കുന്ന ഗ്രീന്‍ | kerala blasters | Nebojša Kosović'. Watch the full breakdown on Final Third."
     },
     {
@@ -139,7 +139,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "2 days ago",
-      "views": "70K views",
+      "views": "71K views",
       "summary": "Analysis and match debrief by Haris Nenmara on ''കോഹ്ലിയുടെ കരിയര്‍ നശിപ്പിച്ചത് താനാണ്'; ഗംഭീറിനെതിരെ രൂക്ഷ വിമര്‍ശനം| Gautam Gambhir'. Watch the full breakdown on Final Third."
     },
     {
@@ -149,7 +149,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "3 days ago",
-      "views": "36K views",
+      "views": "37K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'IPL ലേലത്തിന് 9 മലയാളി താരങ്ങൾ ; ഡിമാൻ്റ് ആർക്കൊക്കെ | IPL Mini Auction'. Watch the full breakdown on Final Third."
     },
     {
@@ -159,7 +159,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
       "published": "3 days ago",
-      "views": "50K views",
+      "views": "51K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'എൻട്രിക്ക് റയൽ വിടും ! കണ്ണു വച്ച് എസി മിലാൻ | January Transfer Window'. Watch the full breakdown on Final Third."
     },
     {
@@ -189,7 +189,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "5 days ago",
-      "views": "24K views",
+      "views": "25K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യാന്‍സന്‍ IPL ഉപേക്ഷിച്ചതിന് പിന്നില്‍... പഞ്ചാബിന് എട്ടിന്‍റെ പണി ! Marco Jansen | punjab kings'. Watch the full breakdown on Final Third."
     },
     {
@@ -2662,7 +2662,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
       "published": "1 week ago",
-      "views": "26K views",
+      "views": "27K views",
       "summary": "വാട്ടർ ബോയ് ആയി തുടരുക !"
     },
     {
