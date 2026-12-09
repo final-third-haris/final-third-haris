@@ -99,7 +99,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "31K views",
+      "views": "33K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഒറ്റ സീസൺ മതി.. എല്ലാം മാറി മറിയാൻ ! Sanju samson | Csk | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -109,7 +109,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "kbfc-isl",
       "playlistTitle": "Kerala Blasters & Indian Football",
       "published": "Yesterday",
-      "views": "67K views",
+      "views": "69K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സനാന്‍റെ വേഗപ്പാച്ചിലുകള്‍, നിരാശ ബാക്കിയാക്കുന്ന ഗ്രീന്‍ | kerala blasters | Nebojša Kosović'. Watch the full breakdown on Final Third."
     },
     {
@@ -129,7 +129,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "3 days ago",
-      "views": "45K views",
+      "views": "46K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'വൈഭവിനെ ഇനി വെട്ടില്ല; സഞ്ജു ആ സ്ഥാനം മറന്നേക്കൂ ? | Sanju Samson'. Watch the full breakdown on Final Third."
     },
     {
@@ -149,7 +149,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "4 days ago",
-      "views": "40K views",
+      "views": "41K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'IPL ലേലത്തിന് 9 മലയാളി താരങ്ങൾ ; ഡിമാൻ്റ് ആർക്കൊക്കെ | IPL Mini Auction'. Watch the full breakdown on Final Third."
     },
     {
