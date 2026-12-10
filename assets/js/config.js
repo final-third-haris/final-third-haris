@@ -98,8 +98,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "10 hours ago",
-      "views": "29K views",
+      "published": "17 hours ago",
+      "views": "32K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യമാൽ ഇല്ലെങ്കിൽ അഡയേമി ഉണ്ട് ! barcelona vs man city'. Watch the full breakdown on Final Third."
     },
     {
@@ -169,7 +169,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
       "published": "5 days ago",
-      "views": "54K views",
+      "views": "55K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'എൻട്രിക്ക് റയൽ വിടും ! കണ്ണു വച്ച് എസി മിലാൻ | January Transfer Window'. Watch the full breakdown on Final Third."
     },
     {
