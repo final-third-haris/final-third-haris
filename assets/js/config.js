@@ -99,7 +99,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
       "published": "Yesterday",
-      "views": "44K views",
+      "views": "46K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യമാൽ ഇല്ലെങ്കിൽ അഡയേമി ഉണ്ട് ! barcelona vs man city'. Watch the full breakdown on Final Third."
     },
     {
@@ -109,7 +109,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "3 days ago",
-      "views": "41K views",
+      "views": "42K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഒറ്റ സീസൺ മതി.. എല്ലാം മാറി മറിയാൻ ! Sanju samson | Csk | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -159,7 +159,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "6 days ago",
-      "views": "52K views",
+      "views": "53K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'IPL ലേലത്തിന് 9 മലയാളി താരങ്ങൾ ; ഡിമാൻ്റ് ആർക്കൊക്കെ | IPL Mini Auction'. Watch the full breakdown on Final Third."
     },
     {
