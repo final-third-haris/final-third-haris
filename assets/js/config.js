@@ -88,18 +88,28 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "rPG0aeVCHWk",
+  featuredVideoId: "h4GhS316DSI",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "h4GhS316DSI",
+      "title": "' ചതിച്ച് ' പോയവർക്കെതിരെ കടുത്ത നടപടികളിലേക്ക് BCCI | IPL | PSL",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "9 hours ago",
+      "views": "48K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on '' ചതിച്ച് ' പോയവർക്കെതിരെ കടുത്ത നടപടികളിലേക്ക് BCCI | IPL | PSL'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "rPG0aeVCHWk",
       "title": "CSK നോട്ടമിടുന്നത് ആരെയൊക്കെ ? IPL Mini Auction 2026 | CSK",
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "18 hours ago",
-      "views": "49K views",
+      "published": "Yesterday",
+      "views": "59K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'CSK നോട്ടമിടുന്നത് ആരെയൊക്കെ ? IPL Mini Auction 2026 | CSK'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "Yesterday",
-      "views": "111K views",
+      "published": "2 days ago",
+      "views": "113K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'കോഹ്ലി ​ഗംഭീർ കലഹങ്ങൾക്ക് ഒരന്ത്യമില്ലേ ! virat kohli | gautam gambhir'. Watch the full breakdown on Final Third."
     },
     {
@@ -118,8 +128,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "6 days ago",
-      "views": "55K views",
+      "published": "1 week ago",
+      "views": "56K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യമാൽ ഇല്ലെങ്കിൽ അഡയേമി ഉണ്ട് ! barcelona vs man city'. Watch the full breakdown on Final Third."
     },
     {
@@ -199,7 +209,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
       "published": "1 week ago",
-      "views": "35K views",
+      "views": "36K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'അത്‌ലറ്റിക്കോയെ പൊളിച്ചു.. യമാലിൻ്റെ പരിക്ക്  പണി തരുമോ | Barcelona | Lamine Yamal'. Watch the full breakdown on Final Third."
     },
     {
@@ -208,7 +218,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "1 week ago",
+      "published": "2 weeks ago",
       "views": "58K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'അന്ന് ബാർസ വിടില്ലായിരുന്നു ! Neymar | Mbappe | Barcelona | PSG'. Watch the full breakdown on Final Third."
     },
@@ -218,7 +228,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "1 week ago",
+      "published": "2 weeks ago",
       "views": "26K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യാന്‍സന്‍ IPL ഉപേക്ഷിച്ചതിന് പിന്നില്‍... പഞ്ചാബിന് എട്ടിന്‍റെ പണി ! Marco Jansen | punjab kings'. Watch the full breakdown on Final Third."
     },
