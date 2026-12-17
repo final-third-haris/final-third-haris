@@ -88,18 +88,38 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "h4GhS316DSI",
+  featuredVideoId: "kn1qtqWP4Gg",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "kn1qtqWP4Gg",
+      "title": "ഗംഭീർ ഇത് കാണുന്നുണ്ടോ?സിറാജും ഹിറ്റ്മാനും ഇവിടെയൊക്കെ തന്നെ കാണും! | Rohit Sharma | Muhammed Siraj",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "2 hours ago",
+      "views": "4.8K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'ഗംഭീർ ഇത് കാണുന്നുണ്ടോ?സിറാജും ഹിറ്റ്മാനും ഇവിടെയൊക്കെ തന്നെ കാണും! | Rohit Sharma | Muhammed Siraj'. Watch the full breakdown on Final Third."
+    },
+    {
+      "id": "GwMubO27xjM",
+      "title": "മുംബൈയും ചെന്നൈയും ഇതെന്ത് ഭാവിച്ചാണ്, പൊന്നും വില കൊയ്ത് ഞെട്ടിച്ചവർ! ipl mini auction 2027 |",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "10 hours ago",
+      "views": "40K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'മുംബൈയും ചെന്നൈയും ഇതെന്ത് ഭാവിച്ചാണ്, പൊന്നും വില കൊയ്ത് ഞെട്ടിച്ചവർ! ipl mini auction 2027 |'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "h4GhS316DSI",
       "title": "' ചതിച്ച് ' പോയവർക്കെതിരെ കടുത്ത നടപടികളിലേക്ക് BCCI | IPL | PSL",
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "14 hours ago",
-      "views": "68K views",
+      "published": "Yesterday",
+      "views": "108K views",
       "summary": "Analysis and match debrief by Haris Nenmara on '' ചതിച്ച് ' പോയവർക്കെതിരെ കടുത്ത നടപടികളിലേക്ക് BCCI | IPL | PSL'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +128,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "Yesterday",
-      "views": "59K views",
+      "published": "2 days ago",
+      "views": "60K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'CSK നോട്ടമിടുന്നത് ആരെയൊക്കെ ? IPL Mini Auction 2026 | CSK'. Watch the full breakdown on Final Third."
     },
     {
@@ -118,8 +138,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 days ago",
-      "views": "114K views",
+      "published": "3 days ago",
+      "views": "115K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'കോഹ്ലി ​ഗംഭീർ കലഹങ്ങൾക്ക് ഒരന്ത്യമില്ലേ ! virat kohli | gautam gambhir'. Watch the full breakdown on Final Third."
     },
     {
@@ -139,7 +159,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "1 week ago",
-      "views": "45K views",
+      "views": "46K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഒറ്റ സീസൺ മതി.. എല്ലാം മാറി മറിയാൻ ! Sanju samson | Csk | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -179,7 +199,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "1 week ago",
-      "views": "85K views",
+      "views": "86K views",
       "summary": "Analysis and match debrief by Haris Nenmara on ''കോഹ്ലിയുടെ കരിയര്‍ നശിപ്പിച്ചത് താനാണ്'; ഗംഭീറിനെതിരെ രൂക്ഷ വിമര്‍ശനം| Gautam Gambhir'. Watch the full breakdown on Final Third."
     },
     {
@@ -208,7 +228,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "1 week ago",
+      "published": "2 weeks ago",
       "views": "36K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'അത്‌ലറ്റിക്കോയെ പൊളിച്ചു.. യമാലിൻ്റെ പരിക്ക്  പണി തരുമോ | Barcelona | Lamine Yamal'. Watch the full breakdown on Final Third."
     },
