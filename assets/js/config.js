@@ -88,18 +88,28 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "kn1qtqWP4Gg",
+  featuredVideoId: "bP5Cp4kKhg4",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "bP5Cp4kKhg4",
+      "title": "ലേലം തൂക്കിയത് SRH ! | IPL 2027 auction  | CSK | SRH | Mi",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "2 hours ago",
+      "views": "4.0K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'ലേലം തൂക്കിയത് SRH ! | IPL 2027 auction  | CSK | SRH | Mi'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "kn1qtqWP4Gg",
       "title": "ഗംഭീർ ഇത് കാണുന്നുണ്ടോ?സിറാജും ഹിറ്റ്മാനും ഇവിടെയൊക്കെ തന്നെ കാണും! | Rohit Sharma | Muhammed Siraj",
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 hours ago",
-      "views": "4.8K views",
+      "published": "7 hours ago",
+      "views": "36K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഗംഭീർ ഇത് കാണുന്നുണ്ടോ?സിറാജും ഹിറ്റ്മാനും ഇവിടെയൊക്കെ തന്നെ കാണും! | Rohit Sharma | Muhammed Siraj'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "10 hours ago",
-      "views": "40K views",
+      "published": "15 hours ago",
+      "views": "45K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'മുംബൈയും ചെന്നൈയും ഇതെന്ത് ഭാവിച്ചാണ്, പൊന്നും വില കൊയ്ത് ഞെട്ടിച്ചവർ! ipl mini auction 2027 |'. Watch the full breakdown on Final Third."
     },
     {
@@ -119,7 +129,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "108K views",
+      "views": "120K views",
       "summary": "Analysis and match debrief by Haris Nenmara on '' ചതിച്ച് ' പോയവർക്കെതിരെ കടുത്ത നടപടികളിലേക്ക് BCCI | IPL | PSL'. Watch the full breakdown on Final Third."
     },
     {
