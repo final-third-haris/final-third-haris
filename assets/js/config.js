@@ -88,18 +88,28 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "bP5Cp4kKhg4",
+  featuredVideoId: "cvOrAf1JzHE",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "cvOrAf1JzHE",
+      "title": "BCCI യെ ആണ് നിങ്ങൾ നോവിച്ചത്! യാൻസണ് ആദ്യ പണി| Marco Jansen | Mitchel Marsh",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "3 hours ago",
+      "views": "14K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'BCCI യെ ആണ് നിങ്ങൾ നോവിച്ചത്! യാൻസണ് ആദ്യ പണി| Marco Jansen | Mitchel Marsh'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "bP5Cp4kKhg4",
       "title": "ലേലം തൂക്കിയത് SRH ! | IPL 2027 auction  | CSK | SRH | Mi",
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 hours ago",
-      "views": "4.0K views",
+      "published": "21 hours ago",
+      "views": "35K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ലേലം തൂക്കിയത് SRH ! | IPL 2027 auction  | CSK | SRH | Mi'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "7 hours ago",
-      "views": "36K views",
+      "published": "Yesterday",
+      "views": "70K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഗംഭീർ ഇത് കാണുന്നുണ്ടോ?സിറാജും ഹിറ്റ്മാനും ഇവിടെയൊക്കെ തന്നെ കാണും! | Rohit Sharma | Muhammed Siraj'. Watch the full breakdown on Final Third."
     },
     {
@@ -118,8 +128,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "15 hours ago",
-      "views": "45K views",
+      "published": "Yesterday",
+      "views": "52K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'മുംബൈയും ചെന്നൈയും ഇതെന്ത് ഭാവിച്ചാണ്, പൊന്നും വില കൊയ്ത് ഞെട്ടിച്ചവർ! ipl mini auction 2027 |'. Watch the full breakdown on Final Third."
     },
     {
@@ -128,8 +138,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "Yesterday",
-      "views": "120K views",
+      "published": "2 days ago",
+      "views": "144K views",
       "summary": "Analysis and match debrief by Haris Nenmara on '' ചതിച്ച് ' പോയവർക്കെതിരെ കടുത്ത നടപടികളിലേക്ക് BCCI | IPL | PSL'. Watch the full breakdown on Final Third."
     },
     {
@@ -138,7 +148,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 days ago",
+      "published": "3 days ago",
       "views": "60K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'CSK നോട്ടമിടുന്നത് ആരെയൊക്കെ ? IPL Mini Auction 2026 | CSK'. Watch the full breakdown on Final Third."
     },
@@ -148,8 +158,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "3 days ago",
-      "views": "115K views",
+      "published": "4 days ago",
+      "views": "116K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'കോഹ്ലി ​ഗംഭീർ കലഹങ്ങൾക്ക് ഒരന്ത്യമില്ലേ ! virat kohli | gautam gambhir'. Watch the full breakdown on Final Third."
     },
     {
