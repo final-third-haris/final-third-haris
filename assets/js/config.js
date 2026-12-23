@@ -98,8 +98,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 hours ago",
-      "views": "949 views",
+      "published": "7 hours ago",
+      "views": "7.7K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'മറഡോണയെ രക്ഷിക്കാൻ കഴിയുമായിരുന്നു! ഡോക്ടർക്ക് കഠിന ശിക്ഷ | Maradona Death'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +108,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "3 hours ago",
-      "views": "6.9K views",
+      "published": "8 hours ago",
+      "views": "27K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'തിലകും അയ്യരും എന്താണ് ഈ കാണിക്കുന്നത് ! India vs Srilanka'. Watch the full breakdown on Final Third."
     },
     {
@@ -118,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "23 hours ago",
-      "views": "65K views",
+      "published": "Yesterday",
+      "views": "79K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സഞ്ജുവിനെ വാനോളം പുകഴ്ത്തി അയ്യർ ! Vaibhav Suryavanshi| Shreyas Iyer | Sanju samson'. Watch the full breakdown on Final Third."
     },
     {
@@ -129,7 +129,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "25K views",
+      "views": "26K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഒരു ത്രോ ഓസീസിൻ്റെ കഥ തീർത്തത് എങ്ങനെ ? Australia Vs Newzeland'. Watch the full breakdown on Final Third."
     },
     {
@@ -139,7 +139,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "2 days ago",
-      "views": "71K views",
+      "views": "72K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'പാക് താരങ്ങൾക്ക് പുല്ല് വില, വിദേശികൾക്ക് കോടികൾ, പരാതി പ്രളയം ! Travis Head | PSL'. Watch the full breakdown on Final Third."
     },
     {
@@ -188,8 +188,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "5 days ago",
-      "views": "55K views",
+      "published": "6 days ago",
+      "views": "56K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ലേലം തൂക്കിയത് SRH ! | IPL 2027 auction  | CSK | SRH | Mi'. Watch the full breakdown on Final Third."
     },
     {
