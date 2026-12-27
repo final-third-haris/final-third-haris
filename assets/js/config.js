@@ -98,8 +98,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "4 hours ago",
-      "views": "8.3K views",
+      "published": "9 hours ago",
+      "views": "19K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'റയല്‍, ബാഴ്സ, ആഴ്സണല്‍, യുണൈറ്റഡ്; വമ്പന്മാരുടെ ട്രാന്‍സ്ഫര്‍ പ്ലാനുകള്‍ |  January Transfer'. Watch the full breakdown on Final Third."
     },
     {
@@ -109,7 +109,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "26K views",
+      "views": "29K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'PSL കോടിക്കിലുക്കത്തിന് പിന്നിൽ | PSL | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -119,7 +119,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "39K views",
+      "views": "40K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'PSL പ്രതിഫലം; പാക് താരങ്ങള്‍ക്ക് കടുത്ത അമർഷം ! ! l PSL | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -128,7 +128,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "Yesterday",
+      "published": "2 days ago",
       "views": "28K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'അയ്യർക്ക് ഡയലോഗടി മാത്രമേ ഉള്ളോ? | Ishan Kishan | India Vs Sri Lanka'. Watch the full breakdown on Final Third."
     },
@@ -139,7 +139,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
       "published": "2 days ago",
-      "views": "61K views",
+      "views": "63K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ജനുവരിയില്‍ റയല്‍ വിനിയെ വിട്ട് കളയുമോ? Real Madrid | Arsenal | vinícius júnior'. Watch the full breakdown on Final Third."
     },
     {
@@ -168,7 +168,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "4 days ago",
+      "published": "5 days ago",
       "views": "123K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സഞ്ജുവിനെ വാനോളം പുകഴ്ത്തി അയ്യർ ! Vaibhav Suryavanshi| Shreyas Iyer | Sanju samson'. Watch the full breakdown on Final Third."
     },
@@ -2871,8 +2871,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
-      "published": "Yesterday",
-      "views": "7.7K views",
+      "published": "2 days ago",
+      "views": "7.8K views",
       "summary": "ആഴ്സണലിന് വിനിയെ വേണം?"
     },
     {
