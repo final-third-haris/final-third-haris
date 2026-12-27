@@ -88,18 +88,28 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "leKpMGkeoSE",
+  featuredVideoId: "3r3UHpa_zmU",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "3r3UHpa_zmU",
+      "title": "റയല്‍, ബാഴ്സ, ആഴ്സണല്‍, യുണൈറ്റഡ്; വമ്പന്മാരുടെ ട്രാന്‍സ്ഫര്‍ പ്ലാനുകള്‍ |  January Transfer",
+      "sport": "football",
+      "playlistId": "PLGWXiMbN17ik",
+      "playlistTitle": "Barcelona",
+      "published": "4 hours ago",
+      "views": "8.3K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'റയല്‍, ബാഴ്സ, ആഴ്സണല്‍, യുണൈറ്റഡ്; വമ്പന്മാരുടെ ട്രാന്‍സ്ഫര്‍ പ്ലാനുകള്‍ |  January Transfer'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "leKpMGkeoSE",
       "title": "PSL കോടിക്കിലുക്കത്തിന് പിന്നിൽ | PSL | IPL",
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "5 hours ago",
-      "views": "7.8K views",
+      "published": "Yesterday",
+      "views": "26K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'PSL കോടിക്കിലുക്കത്തിന് പിന്നിൽ | PSL | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "10 hours ago",
-      "views": "27K views",
+      "published": "Yesterday",
+      "views": "39K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'PSL പ്രതിഫലം; പാക് താരങ്ങള്‍ക്ക് കടുത്ത അമർഷം ! ! l PSL | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -119,7 +129,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "26K views",
+      "views": "28K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'അയ്യർക്ക് ഡയലോഗടി മാത്രമേ ഉള്ളോ? | Ishan Kishan | India Vs Sri Lanka'. Watch the full breakdown on Final Third."
     },
     {
@@ -128,8 +138,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
-      "published": "Yesterday",
-      "views": "49K views",
+      "published": "2 days ago",
+      "views": "61K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ജനുവരിയില്‍ റയല്‍ വിനിയെ വിട്ട് കളയുമോ? Real Madrid | Arsenal | vinícius júnior'. Watch the full breakdown on Final Third."
     },
     {
@@ -138,7 +148,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "3 days ago",
+      "published": "4 days ago",
       "views": "28K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'മറഡോണയെ രക്ഷിക്കാൻ കഴിയുമായിരുന്നു! ഡോക്ടർക്ക് കഠിന ശിക്ഷ | Maradona Death'. Watch the full breakdown on Final Third."
     },
@@ -148,7 +158,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "3 days ago",
+      "published": "4 days ago",
       "views": "44K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'തിലകും അയ്യരും എന്താണ് ഈ കാണിക്കുന്നത് ! India vs Srilanka'. Watch the full breakdown on Final Third."
     },
@@ -159,7 +169,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "4 days ago",
-      "views": "118K views",
+      "views": "123K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സഞ്ജുവിനെ വാനോളം പുകഴ്ത്തി അയ്യർ ! Vaibhav Suryavanshi| Shreyas Iyer | Sanju samson'. Watch the full breakdown on Final Third."
     },
     {
@@ -168,7 +178,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "4 days ago",
+      "published": "5 days ago",
       "views": "32K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഒരു ത്രോ ഓസീസിൻ്റെ കഥ തീർത്തത് എങ്ങനെ ? Australia Vs Newzeland'. Watch the full breakdown on Final Third."
     },
@@ -178,7 +188,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "5 days ago",
+      "published": "6 days ago",
       "views": "75K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'പാക് താരങ്ങൾക്ക് പുല്ല് വില, വിദേശികൾക്ക് കോടികൾ, പരാതി പ്രളയം ! Travis Head | PSL'. Watch the full breakdown on Final Third."
     },
@@ -188,7 +198,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "6 days ago",
+      "published": "1 week ago",
       "views": "71K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'കോഹ്ലി ഗംഭീർ കലഹം തീർന്നിട്ടില്ല, ഉറപ്പ് ! | Virat Kohli | Gautam Gambhir | Rohit Sharma'. Watch the full breakdown on Final Third."
     },
@@ -198,7 +208,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "6 days ago",
+      "published": "1 week ago",
       "views": "48K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'മെഗാ ഓക്ഷൻ വന്നാൽ വൈഭവിന് എത്ര തുക കിട്ടും ? | Siddharth Joon | Vaibhav Suryavanshi'. Watch the full breakdown on Final Third."
     },
@@ -2862,7 +2872,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
       "published": "Yesterday",
-      "views": "6.4K views",
+      "views": "7.7K views",
       "summary": "ആഴ്സണലിന് വിനിയെ വേണം?"
     },
     {
