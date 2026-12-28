@@ -8,43 +8,43 @@
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/football/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/cricket/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/about.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/editorial.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/contact.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/privacy.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/terms.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1402,6 +1402,34 @@
       <video:description>Analysis and match debrief by Haris Nenmara on 'റയല്‍, ബാഴ്സ, ആഴ്സണല്‍, യുണൈറ്റഡ്; വമ്പന്മാരുടെ ട്രാന്‍സ്ഫര്‍ പ്ലാനുകള്‍ |  January Transfer'. Watch the full breakdown on Final Third.</video:description>
       <video:player_loc>https://www.youtube.com/embed/3r3UHpa_zmU</video:player_loc>
       <video:publication_date>2026-12-27T09:25:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.finalthird-haris.com/cricket/virat-kohli-bfmnke/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BFmNkeVepug/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>വഴി തടഞ്ഞ് തോന്ന്യാസം; ലണ്ടനിലേക്ക് മാറിയത് എന്ത് കൊണ്ടാണെന്ന് മനസിലായോ? Virat Kohli</video:title>
+      <video:description>Analysis and match debrief by Haris Nenmara on 'വഴി തടഞ്ഞ് തോന്ന്യാസം; ലണ്ടനിലേക്ക് മാറിയത് എന്ത് കൊണ്ടാണെന്ന് മനസിലായോ? Virat Kohli'. Watch the full breakdown on Final Third.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BFmNkeVepug</video:player_loc>
+      <video:publication_date>2026-12-28T15:46:46+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.finalthird-haris.com/cricket/vaibhav-sooryavanshi--elojc/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-eLoJcwGtyc/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>ആദ്യ പന്ത് തന്നെ സ്റ്റേഡിയത്തിന് പുറത്ത്, വൈഭവിനെ വീഴ്ത്താന്‍ വഴിയില്ല ! | vaibhav sooryavanshi</video:title>
+      <video:description>Analysis and match debrief by Haris Nenmara on 'ആദ്യ പന്ത് തന്നെ സ്റ്റേഡിയത്തിന് പുറത്ത്, വൈഭവിനെ വീഴ്ത്താന്‍ വഴിയില്ല ! | vaibhav sooryavanshi'. Watch the full breakdown on Final Third.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-eLoJcwGtyc</video:player_loc>
+      <video:publication_date>2026-12-28T08:56:38+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
