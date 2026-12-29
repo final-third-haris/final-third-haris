@@ -98,8 +98,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "european-football",
       "playlistTitle": "European & World Football",
-      "published": "3 hours ago",
-      "views": "3.0K views",
+      "published": "9 hours ago",
+      "views": "7.6K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഇവിടെ ക്രിക്കറ്റ് മാത്രം മതി, മറുത്തൊന്നും ചോദിക്കാൻ നിക്കണ്ട! Indian football| Oci players'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +108,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
-      "published": "5 hours ago",
-      "views": "11K views",
+      "published": "10 hours ago",
+      "views": "25K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യുദ്ധം  വേണ്ട, എംബാപ്പെയെ ചേര്‍ത്ത് പിടിച്ച റോണോ | Cristiano Ronaldo | Kylian mbappe'. Watch the full breakdown on Final Third."
     },
     {
@@ -118,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "23 hours ago",
-      "views": "46K views",
+      "published": "Yesterday",
+      "views": "49K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'വഴി തടഞ്ഞ് തോന്ന്യാസം; ലണ്ടനിലേക്ക് മാറിയത് എന്ത് കൊണ്ടാണെന്ന് മനസിലായോ? Virat Kohli'. Watch the full breakdown on Final Third."
     },
     {
@@ -129,7 +129,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "51K views",
+      "views": "54K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ആദ്യ പന്ത് തന്നെ സ്റ്റേഡിയത്തിന് പുറത്ത്, വൈഭവിനെ വീഴ്ത്താന്‍ വഴിയില്ല ! | vaibhav sooryavanshi'. Watch the full breakdown on Final Third."
     },
     {
@@ -139,7 +139,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
       "published": "2 days ago",
-      "views": "51K views",
+      "views": "53K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'റയല്‍, ബാഴ്സ, ആഴ്സണല്‍, യുണൈറ്റഡ്; വമ്പന്മാരുടെ ട്രാന്‍സ്ഫര്‍ പ്ലാനുകള്‍ |  January Transfer'. Watch the full breakdown on Final Third."
     },
     {
@@ -209,7 +209,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "1 week ago",
-      "views": "125K views",
+      "views": "126K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'സഞ്ജുവിനെ വാനോളം പുകഴ്ത്തി അയ്യർ ! Vaibhav Suryavanshi| Shreyas Iyer | Sanju samson'. Watch the full breakdown on Final Third."
     },
     {
@@ -2911,8 +2911,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
-      "published": "21 hours ago",
-      "views": "18K views",
+      "published": "Yesterday",
+      "views": "20K views",
       "summary": "ഇത് എന്തിൻ്റെ കുഞ്ഞാണാവോ ! Vaibhav Suryavanshi"
     },
     {
@@ -2921,8 +2921,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
-      "published": "3 days ago",
-      "views": "8.5K views",
+      "published": "4 days ago",
+      "views": "8.6K views",
       "summary": "ആഴ്സണലിന് വിനിയെ വേണം?"
     },
     {
