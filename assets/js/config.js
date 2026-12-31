@@ -99,7 +99,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "Yesterday",
-      "views": "27K views",
+      "views": "28K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'കംബാക്ക് സഞ്ജുവിന്‍റെ DNA യിലുള്ളതാണ്... തിരിച്ച് വരും ! Sanju samson | t20 world cup 2026'. Watch the full breakdown on Final Third."
     },
     {
@@ -119,7 +119,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
       "published": "2 days ago",
-      "views": "50K views",
+      "views": "51K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യുദ്ധം  വേണ്ട, എംബാപ്പെയെ ചേര്‍ത്ത് പിടിച്ച റോണോ | Cristiano Ronaldo | Kylian mbappe'. Watch the full breakdown on Final Third."
     },
     {
@@ -128,7 +128,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 days ago",
+      "published": "3 days ago",
       "views": "54K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'വഴി തടഞ്ഞ് തോന്ന്യാസം; ലണ്ടനിലേക്ക് മാറിയത് എന്ത് കൊണ്ടാണെന്ന് മനസിലായോ? Virat Kohli'. Watch the full breakdown on Final Third."
     },
@@ -149,7 +149,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
       "published": "4 days ago",
-      "views": "59K views",
+      "views": "60K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'റയല്‍, ബാഴ്സ, ആഴ്സണല്‍, യുണൈറ്റഡ്; വമ്പന്മാരുടെ ട്രാന്‍സ്ഫര്‍ പ്ലാനുകള്‍ |  January Transfer'. Watch the full breakdown on Final Third."
     },
     {
@@ -169,7 +169,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "5 days ago",
-      "views": "56K views",
+      "views": "57K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'PSL പ്രതിഫലം; പാക് താരങ്ങള്‍ക്ക് കടുത്ത അമർഷം ! ! l PSL | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -2921,8 +2921,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
-      "published": "20 hours ago",
-      "views": "1.9K views",
+      "published": "Yesterday",
+      "views": "2.0K views",
       "summary": "കംബാക്ക് സഞ്ജുവിന്‍റെ DNA യിലുള്ളതാണ്... തിരിച്ച് വരും ! Sanju samson | t20 world cup 2026"
     },
     {
@@ -2931,7 +2931,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
-      "published": "2 days ago",
+      "published": "3 days ago",
       "views": "21K views",
       "summary": "ഇത് എന്തിൻ്റെ കുഞ്ഞാണാവോ ! Vaibhav Suryavanshi"
     },
@@ -2941,7 +2941,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
-      "published": "5 days ago",
+      "published": "6 days ago",
       "views": "8.7K views",
       "summary": "ആഴ്സണലിന് വിനിയെ വേണം?"
     },
