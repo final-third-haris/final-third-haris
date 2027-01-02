@@ -88,18 +88,28 @@ const FINAL_THIRD_CONFIG = {
     ]
   },
 
-  featuredVideoId: "7rKU4iQkBC0",
+  featuredVideoId: "IMeK9MucRK0",
 
   // 300+ Authentic Videos from YouTube @FinalThird_HarisNenmara
   videos: [
+    {
+      "id": "IMeK9MucRK0",
+      "title": "BCCI വീഡിയോയിൽ നിന്ന് വെട്ടിയാലും ആരാധകർ മറക്കില്ല.. തീർച്ച !  Sanju samson | T20 World Cup",
+      "sport": "cricket",
+      "playlistId": "indian-cricket",
+      "playlistTitle": "Indian Cricket Team",
+      "published": "5 hours ago",
+      "views": "17K views",
+      "summary": "Analysis and match debrief by Haris Nenmara on 'BCCI വീഡിയോയിൽ നിന്ന് വെട്ടിയാലും ആരാധകർ മറക്കില്ല.. തീർച്ച !  Sanju samson | T20 World Cup'. Watch the full breakdown on Final Third."
+    },
     {
       "id": "7rKU4iQkBC0",
       "title": "ഗബ്രിയേലിനെ വച്ച് മൗറീന്യോക്ക് പ്ലാൻ വല്ലതുമുണ്ടോ ? JJ Gabriel | Real Madrid",
       "sport": "football",
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
-      "published": "4 hours ago",
-      "views": "4.5K views",
+      "published": "21 hours ago",
+      "views": "22K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഗബ്രിയേലിനെ വച്ച് മൗറീന്യോക്ക് പ്ലാൻ വല്ലതുമുണ്ടോ ? JJ Gabriel | Real Madrid'. Watch the full breakdown on Final Third."
     },
     {
@@ -108,8 +118,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
-      "published": "6 hours ago",
-      "views": "11K views",
+      "published": "23 hours ago",
+      "views": "31K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ജോസേ ആഴ്സണലിനെ പൊളിച്ച ആ രാത്രി ! ഇക്കൊല്ലം കംബാക്കുണ്ട് ... | Real Madrid | Uefa champions league'. Watch the full breakdown on Final Third."
     },
     {
@@ -118,7 +128,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "2 days ago",
+      "published": "3 days ago",
       "views": "30K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'കംബാക്ക് സഞ്ജുവിന്‍റെ DNA യിലുള്ളതാണ്... തിരിച്ച് വരും ! Sanju samson | t20 world cup 2026'. Watch the full breakdown on Final Third."
     },
@@ -128,8 +138,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "european-football",
       "playlistTitle": "European & World Football",
-      "published": "3 days ago",
-      "views": "21K views",
+      "published": "4 days ago",
+      "views": "22K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ഇവിടെ ക്രിക്കറ്റ് മാത്രം മതി, മറുത്തൊന്നും ചോദിക്കാൻ നിക്കണ്ട! Indian football| Oci players'. Watch the full breakdown on Final Third."
     },
     {
@@ -138,8 +148,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLRqJyYpkYUnHsNkojNOoKGYrBITpb_ksS",
       "playlistTitle": "Real Madrid",
-      "published": "3 days ago",
-      "views": "54K views",
+      "published": "4 days ago",
+      "views": "55K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'യുദ്ധം  വേണ്ട, എംബാപ്പെയെ ചേര്‍ത്ത് പിടിച്ച റോണോ | Cristiano Ronaldo | Kylian mbappe'. Watch the full breakdown on Final Third."
     },
     {
@@ -149,7 +159,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
       "published": "4 days ago",
-      "views": "54K views",
+      "views": "55K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'വഴി തടഞ്ഞ് തോന്ന്യാസം; ലണ്ടനിലേക്ക് മാറിയത് എന്ത് കൊണ്ടാണെന്ന് മനസിലായോ? Virat Kohli'. Watch the full breakdown on Final Third."
     },
     {
@@ -158,8 +168,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "4 days ago",
-      "views": "59K views",
+      "published": "5 days ago",
+      "views": "60K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'ആദ്യ പന്ത് തന്നെ സ്റ്റേഡിയത്തിന് പുറത്ത്, വൈഭവിനെ വീഴ്ത്താന്‍ വഴിയില്ല ! | vaibhav sooryavanshi'. Watch the full breakdown on Final Third."
     },
     {
@@ -168,7 +178,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "football",
       "playlistId": "PLGWXiMbN17ik",
       "playlistTitle": "Barcelona",
-      "published": "5 days ago",
+      "published": "6 days ago",
       "views": "61K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'റയല്‍, ബാഴ്സ, ആഴ്സണല്‍, യുണൈറ്റഡ്; വമ്പന്മാരുടെ ട്രാന്‍സ്ഫര്‍ പ്ലാനുകള്‍ |  January Transfer'. Watch the full breakdown on Final Third."
     },
@@ -178,7 +188,7 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "6 days ago",
+      "published": "1 week ago",
       "views": "34K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'PSL കോടിക്കിലുക്കത്തിന് പിന്നിൽ | PSL | IPL'. Watch the full breakdown on Final Third."
     },
@@ -188,8 +198,8 @@ const FINAL_THIRD_CONFIG = {
       "sport": "cricket",
       "playlistId": "indian-cricket",
       "playlistTitle": "Indian Cricket Team",
-      "published": "6 days ago",
-      "views": "57K views",
+      "published": "1 week ago",
+      "views": "58K views",
       "summary": "Analysis and match debrief by Haris Nenmara on 'PSL പ്രതിഫലം; പാക് താരങ്ങള്‍ക്ക് കടുത്ത അമർഷം ! ! l PSL | IPL'. Watch the full breakdown on Final Third."
     },
     {
@@ -2936,13 +2946,33 @@ const FINAL_THIRD_CONFIG = {
 
   shorts: [
     {
+      "id": "CurjUQaUXLM",
+      "title": "2026 ലെ ഏറ്റവും മികച്ച റയൽ മാഡ്രിഡ് മൊമെൻ്റ് | Real Madrid  | Kylian Mbappe",
+      "sport": "football",
+      "playlistId": "latest",
+      "playlistTitle": "Latest Release",
+      "published": "7 hours ago",
+      "views": "837 views",
+      "summary": "2026 ലെ ഏറ്റവും മികച്ച റയൽ മാഡ്രിഡ് മൊമെൻ്റ് | Real Madrid  | Kylian Mbappe"
+    },
+    {
+      "id": "SZn1K-8ky_A",
+      "title": "അവൻ വന്നൂ  | jj Gabriel",
+      "sport": "football",
+      "playlistId": "latest",
+      "playlistTitle": "Latest Release",
+      "published": "8 hours ago",
+      "views": "1.1K views",
+      "summary": "അവൻ വന്നൂ  | jj Gabriel"
+    },
+    {
       "id": "z54hDOw2quo",
       "title": "കംബാക്ക് സഞ്ജുവിന്‍റെ DNA യിലുള്ളതാണ്... തിരിച്ച് വരും ! Sanju samson | t20 world cup 2026",
       "sport": "football",
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
       "published": "2 days ago",
-      "views": "2.7K views",
+      "views": "2.9K views",
       "summary": "കംബാക്ക് സഞ്ജുവിന്‍റെ DNA യിലുള്ളതാണ്... തിരിച്ച് വരും ! Sanju samson | t20 world cup 2026"
     },
     {
@@ -2952,7 +2982,7 @@ const FINAL_THIRD_CONFIG = {
       "playlistId": "latest",
       "playlistTitle": "Latest Release",
       "published": "4 days ago",
-      "views": "21K views",
+      "views": "22K views",
       "summary": "ഇത് എന്തിൻ്റെ കുഞ്ഞാണാവോ ! Vaibhav Suryavanshi"
     },
     {

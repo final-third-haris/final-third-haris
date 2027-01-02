@@ -8,43 +8,43 @@
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/football/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/cricket/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/about.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/editorial.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/contact.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/privacy.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.finalthird-haris.com/terms.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1500,6 +1500,20 @@
       <video:description>Analysis and match debrief by Haris Nenmara on 'ഗബ്രിയേലിനെ വച്ച് മൗറീന്യോക്ക് പ്ലാൻ വല്ലതുമുണ്ടോ ? JJ Gabriel | Real Madrid'. Watch the full breakdown on Final Third.</video:description>
       <video:player_loc>https://www.youtube.com/embed/7rKU4iQkBC0</video:player_loc>
       <video:publication_date>2027-01-01T16:35:11+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.finalthird-haris.com/cricket/bcci-sanju-samson-t20-world-cup-imek9m/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/IMeK9MucRK0/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>BCCI വീഡിയോയിൽ നിന്ന് വെട്ടിയാലും ആരാധകർ മറക്കില്ല.. തീർച്ച !  Sanju samson | T20 World Cup</video:title>
+      <video:description>Analysis and match debrief by Haris Nenmara on 'BCCI വീഡിയോയിൽ നിന്ന് വെട്ടിയാലും ആരാധകർ മറക്കില്ല.. തീർച്ച !  Sanju samson | T20 World Cup'. Watch the full breakdown on Final Third.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/IMeK9MucRK0</video:player_loc>
+      <video:publication_date>2027-01-02T08:34:39+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
